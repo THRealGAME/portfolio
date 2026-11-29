@@ -1,0 +1,46 @@
+{
+  "projecten": [
+    {
+      "titel": "RDP met tunneling via Tailscale",
+      "samenvatting": "Persoonlijk project waar ik toegang wou krijgen naar mijn desktop van buiten mijn thuisnetwerk.",
+      "afbeelding": "images/Tailscale.png",
+      "alt": "Afbeelding bij het project RDP met tunneling via Tailscale",
+      "link": "project-tailscale.html"
+    },
+    {
+      "titel": "Project 2",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "images/sfeer-2.jpeg",
+      "alt": "Kasseipad tussen bomen in het avondlicht",
+      "link": "project-2.html"
+    },
+    {
+      "titel": "Project 3",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "images/sfeer-3.jpeg",
+      "alt": "Houten wandelpad tussen wilgen en riet",
+      "link": "project-3.html"
+    },
+    {
+      "titel": "Project 4",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "images/sfeer-1.jpeg",
+      "alt": "Betegeld wandelpad met een metalen leuning in het groen",
+      "link": "project-4.html"
+    },
+    {
+      "titel": "Project 5",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "images/sfeer-2.jpeg",
+      "alt": "Kasseipad tussen bomen in het avondlicht",
+      "link": "project-5.html"
+    },
+    {
+      "titel": "Project 6",
+      "samenvatting": "De nieuwste projecten komen weldra online.",
+      "afbeelding": "images/sfeer-3.jpeg",
+      "alt": "Houten wandelpad tussen wilgen en riet",
+      "link": "project-6.html"
+    }
+  ]
+}
