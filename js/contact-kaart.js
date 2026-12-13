@@ -1,4 +1,3 @@
-// Controleer deze coordinaten in Google Maps (rechtermuisknop op de plek) en pas ze zo nodig aan.
 const lat = 51.2305;
 const lng = 4.4265;
 
