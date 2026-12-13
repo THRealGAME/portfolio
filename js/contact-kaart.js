@@ -8,7 +8,18 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
 }).addTo(kaart);
 
-L.marker([lat, lng])
+const mijnIcoon = L.icon({
+  iconUrl: 'images/logo-marker.svg',
+  iconSize: [48, 48],
+  iconAnchor: [24, 24],
+  popupAnchor: [0, -24]
+});
+
+L.marker([lat, lng], {
+  icon: mijnIcoon,
+  alt: 'Logo van Ayman Elomari op AP Hogeschool, campus Spoor Noord',
+  title: 'AP Hogeschool, campus Spoor Noord'
+})
   .addTo(kaart)
-  .bindPopup('AP Hogeschool, Campus Spoor Noord')
+  .bindPopup('AP Hogeschool, campus Spoor Noord')
   .openPopup();

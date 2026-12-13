@@ -2,43 +2,43 @@
   "projecten": [
     {
       "titel": "RDP met tunneling via Tailscale",
-      "samenvatting": "Persoonlijk project waar ik toegang wou krijgen naar mijn desktop van buiten mijn thuisnetwerk.",
-      "afbeelding": "images/Tailscale.png",
-      "alt": "Afbeelding bij het project RDP met tunneling via Tailscale",
+      "samenvatting": "Vanop school mijn desktop thuis gebruiken met Remote Desktop, via een versleutelde Tailscale-tunnel en zonder open poorten.",
+      "afbeelding": "images/tailscale-opstelling.webp",
+      "alt": "Schema van de Tailscale-opstelling: de laptop op school maakt via een versleutelde Tailscale-tunnel verbinding met de Intel NUC en met de gaming-desktop thuis",
       "link": "project-tailscale.html"
     },
     {
-      "titel": "Project 2",
-      "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/sfeer-2.jpeg",
-      "alt": "Kasseipad tussen bomen in het avondlicht",
-      "link": "project-2.html"
+      "titel": "Intel NUC als thuisserver",
+      "samenvatting": "Een oude Intel NUC kreeg een tweede leven als thuisserver met Proxmox, een NAS en een mediaserver.",
+      "afbeelding": "images/intel-nuc.webp",
+      "alt": "Een Intel NUC, een kleine vierkante computer met een zwarte bovenkant en een zilveren behuizing",
+      "link": "project-intel-nuc.html"
     },
     {
-      "titel": "Project 3",
-      "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/sfeer-3.jpeg",
-      "alt": "Houten wandelpad tussen wilgen en riet",
-      "link": "project-3.html"
+      "titel": "Proxmox met LXC-containers",
+      "samenvatting": "Proxmox VE op mijn NUC verdeelt één kleine computer over meerdere virtuele machines en containers.",
+      "afbeelding": "images/proxmox-logo.webp",
+      "alt": "Logo van Proxmox, een oranje en zwarte X",
+      "link": "project-proxmox.html"
     },
     {
-      "titel": "Project 4",
-      "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/sfeer-1.jpeg",
-      "alt": "Betegeld wandelpad met een metalen leuning in het groen",
-      "link": "project-4.html"
+      "titel": "Nextcloud als NAS",
+      "samenvatting": "Mijn eigen NAS voor foto's, documenten en back-ups, met een back-up naar een tweede schijf.",
+      "afbeelding": "images/nextcloud-logo.webp",
+      "alt": "Logo van Nextcloud, drie witte ringen op een blauwe achtergrond",
+      "link": "project-nextcloud.html"
     },
     {
       "titel": "Project 5",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/sfeer-2.jpeg",
+      "afbeelding": "images/kasseipad-bomen.webp",
       "alt": "Kasseipad tussen bomen in het avondlicht",
       "link": "project-5.html"
     },
     {
       "titel": "Project 6",
       "samenvatting": "De nieuwste projecten komen weldra online.",
-      "afbeelding": "images/sfeer-3.jpeg",
+      "afbeelding": "images/houten-wandelpad.webp",
       "alt": "Houten wandelpad tussen wilgen en riet",
       "link": "project-6.html"
     }

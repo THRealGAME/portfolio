@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="nl-BE" class="2xl:text-xl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intel NUC als thuisserver — Ayman Elomari</title>
+    <meta name="description" content="Project van Ayman Elomari: een Intel NUC5i3RYH omgebouwd tot thuisserver met Proxmox VE, Nextcloud, Jellyfin en Tailscale.">
+    <meta name="theme-color" content="#030712">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&amp;display=swap">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/menu.js"></script>
+    <script defer src="js/script.js"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-900 dark:bg-gray-950 dark:text-gray-100">
+    <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-gray-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">Ga naar de inhoud</a>
+
+    <div class="mx-auto max-w-7xl px-4 py-4">
+
+        <header class="mb-4 flex items-start justify-between gap-4 rounded-lg bg-gray-950 p-4 text-white dark:bg-gray-900">
+            <div class="flex flex-col gap-3">
+                <a href="index.html" class="w-max rounded-lg font-mono text-lg font-semibold sm:text-2xl md:text-3xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">
+                    <span class="sr-only">Ayman Elomari, naar de startpagina</span>
+                    <span aria-hidden="true" class="inline-flex items-center"><span class="text-cyan-400">Ayman</span><span class="text-gray-400">@</span><span class="text-blue-400">Elomari</span><span class="text-gray-400">:~$</span><span class="ml-1 inline-block h-5 w-2 bg-cyan-400 sm:ml-2 sm:h-6 sm:w-3 md:h-8 md:w-4"></span></span>
+                </a>
+                <input type="checkbox" id="menu-schakelaar" class="peer sr-only">
+                <label for="menu-schakelaar" class="inline-flex w-max cursor-pointer items-center gap-2 rounded-lg border border-gray-600 px-3 py-2 hover:bg-gray-800 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-cyan-600 md:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    Menu
+                </label>
+                <nav aria-label="Hoofdmenu" class="hidden peer-checked:block md:block">
+                    <ul class="flex flex-col gap-1 md:flex-row md:flex-wrap md:items-center">
+                        <li><a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">Home</a></li>
+                        <li id="menu-portfolio" class="relative">
+                            <div class="flex items-center">
+                                <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">Portfolio</a>
+                                <button type="button" id="submenu-knop" aria-expanded="false" aria-controls="submenu" class="cursor-pointer rounded-lg px-2 py-2 hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">
+                                    <span class="sr-only">Toon projecten</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="m6 9 6 6 6-6"/></svg>
+                                </button>
+                            </div>
+                            <ul id="submenu" hidden class="z-20 mt-1 rounded-lg bg-gray-800 p-2 md:absolute md:left-0 md:w-max md:shadow-sm">
+                                <li><a href="project-tailscale.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">RDP met tunneling via Tailscale</a></li>
+                                <li><a href="project-intel-nuc.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600 bg-cyan-800 font-semibold" aria-current="page">Intel NUC als thuisserver</a></li>
+                                <li><a href="project-proxmox.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">Proxmox met LXC-containers</a></li>
+                                <li><a href="project-nextcloud.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">Nextcloud als NAS</a></li>
+                                <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">Project 5</a></li>
+                                <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">Project 6</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="flex shrink-0 flex-col items-end gap-3 md:flex-row md:items-center">
+                <img src="images/icon.svg" alt="Logo van Ayman Elomari" width="64" height="64" class="size-12 sm:size-14 md:size-20">
+                <button type="button" id="modus-knop" class="cursor-pointer rounded-lg border border-gray-600 px-2 py-2 text-xs hover:bg-gray-800 sm:px-3 sm:text-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">Donkere modus</button>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-3 lg:grid-cols-5">
+
+            <main id="inhoud" class="rounded-lg bg-white p-4 md:col-span-2 lg:col-span-4 dark:bg-gray-900">
+                <h1 class="text-3xl font-semibold text-cyan-700 md:text-4xl dark:text-cyan-300 mb-4">Intel NUC als thuisserver</h1>
+                <section>
+                    <h2 class="sr-only">Beelden van het project</h2>
+                    <div tabindex="0" role="region" aria-label="Slideshow met beelden van het project" class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">
+                        <figure id="dia-1" class="w-full shrink-0 snap-center">
+                            <img src="images/intel-nuc.webp" alt="Een Intel NUC, een kleine vierkante computer met een zwarte bovenkant en een zilveren behuizing" width="1200" height="675" fetchpriority="high" class="aspect-video w-full rounded-lg border border-gray-300 object-cover dark:border-gray-700">
+                            <figcaption class="mt-2 text-sm text-gray-700 dark:text-gray-300">Dia 1 van 3: de Intel NUC5i3RYH die als thuisserver dient</figcaption>
+                        </figure>
+                        <figure id="dia-2" class="w-full shrink-0 snap-center">
+                            <img src="images/proxmox-structuur.webp" alt="Schema van Proxmox op de Intel NUC met de gasten Nextcloud, Jellyfin, Tailscale en het geplande Bitwarden, en de opslag op een NVMe-schijf met back-up naar een Toshiba-schijf" width="1600" height="900" loading="lazy" class="aspect-video w-full rounded-lg border border-gray-300 object-cover dark:border-gray-700">
+                            <figcaption class="mt-2 text-sm text-gray-700 dark:text-gray-300">Dia 2 van 3: Proxmox VE met zijn gasten en de opslag</figcaption>
+                        </figure>
+                        <figure id="dia-3" class="w-full shrink-0 snap-center">
+                            <img src="images/tailscale-opstelling.webp" alt="Schema van de Tailscale-opstelling: de laptop op school maakt via een versleutelde Tailscale-tunnel verbinding met de Intel NUC en met de gaming-desktop thuis" width="1600" height="900" loading="lazy" class="aspect-video w-full rounded-lg border border-gray-300 object-cover dark:border-gray-700">
+                            <figcaption class="mt-2 text-sm text-gray-700 dark:text-gray-300">Dia 3 van 3: de NUC in mijn Tailscale-opstelling</figcaption>
+                        </figure>
+                    </div>
+                    <ul class="mt-2 flex justify-center gap-1">
+                        <li><a href="#dia-1" class="flex size-10 items-center justify-center rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600"><span class="size-3 rounded-full bg-gray-500 dark:bg-gray-400" aria-hidden="true"></span><span class="sr-only">Dia 1</span></a></li>
+                        <li><a href="#dia-2" class="flex size-10 items-center justify-center rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600"><span class="size-3 rounded-full bg-gray-500 dark:bg-gray-400" aria-hidden="true"></span><span class="sr-only">Dia 2</span></a></li>
+                        <li><a href="#dia-3" class="flex size-10 items-center justify-center rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600"><span class="size-3 rounded-full bg-gray-500 dark:bg-gray-400" aria-hidden="true"></span><span class="sr-only">Dia 3</span></a></li>
+                    </ul>
+                </section>
+
+                <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
+                    <div class="flex max-w-2xl flex-col gap-4 leading-relaxed">
+                        <p>Een Intel NUC5i3RYH met 12 GB RAM kreeg bij mij een tweede leven als thuisserver. De NUC draait headless: zonder scherm of toetsenbord. Ik beheer hem volledig op afstand.</p>
+                        <p>Op de 250 GB Samsung 850 EVO staat Proxmox VE. Daarop draaien Nextcloud als NAS, Jellyfin als mediaserver en Tailscale voor toegang van buiten het thuisnetwerk.</p>
+                        <p>Een 1 TB NVMe-schijf dient als opslag voor de NAS. Een 1 TB Toshiba-schijf bewaart de back-up daarvan.</p>
+                        <p>Dit hele project maakt gebruikt van onderdelen van oude IT-apparaten die weggegooid gingen worden. De Intel-NUC kreeg ik van mijn werk toen het weggegooid ging worden. De DDR3L SODIMM RAM, 1TB Nvme en Toshiba HDD die erin zitten zijn allemaal gerecycleerd uit oude laptops</p>
+                        <p>E-waste kan altijd hergebruikt worden en dit project is een voorbeeld hiervan.</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="images/proxmox-logo.webp" alt="Logo van Proxmox, een oranje en zwarte X" width="1200" height="675" loading="lazy" class="aspect-video w-full rounded-lg border border-gray-300 object-cover dark:border-gray-700">
+                        <img src="images/nextcloud-logo.webp" alt="Logo van Nextcloud, drie witte ringen op een blauwe achtergrond" width="1200" height="675" loading="lazy" class="aspect-video w-full rounded-lg border border-gray-300 object-cover dark:border-gray-700">
+                    </div>
+                </div>
+            </main>
+
+            <aside class="flex flex-col justify-between gap-6 rounded-lg bg-gray-950 p-4 text-white dark:bg-gray-900">
+                <div>
+                    <h2 class="mb-3 text-xl font-semibold">Projectinfo</h2>
+                    <ul class="grid grid-cols-1 gap-3 sm:grid-cols-3 md:grid-cols-1">
+                        <li class="border-b border-gray-700 pb-2">
+                            <p class="text-sm text-gray-300">Hardware</p>
+                            <p>Intel NUC5i3RYH, 12 GB RAM</p>
+                        </li>
+                        <li class="border-b border-gray-700 pb-2">
+                            <p class="text-sm text-gray-300">Opslag</p>
+                            <p>250 GB SSD, 1 TB NVMe, 1 TB Toshiba</p>
+                        </li>
+                        <li class="border-b border-gray-700 pb-2">
+                            <p class="text-sm text-gray-300">Rol</p>
+                            <p>Persoonlijk project</p>
+                        </li>
+                    </ul>
+                </div>
+                <a href="portfolio.html" class="inline-flex w-max items-center gap-2 rounded-lg bg-cyan-700 px-4 py-2 font-semibold text-white hover:bg-cyan-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-5"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+                    Terug
+                </a>
+            </aside>
+
+        </div>
+
+        <footer class="mt-4 flex flex-col gap-2 rounded-lg bg-gray-800 p-4 text-white sm:flex-row sm:justify-between dark:bg-gray-900">
+            <p>&copy; <span data-jaar>2026</span> Ayman Elomari</p>
+            <p><a href="mailto:ayman.elomari@student.ap.be" class="underline hover:no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-600">ayman.elomari@student.ap.be</a></p>
+        </footer>
+
+    </div>
+</body>
+
+</html>
