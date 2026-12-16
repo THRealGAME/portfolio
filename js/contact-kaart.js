@@ -1,5 +1,5 @@
-const lat = 51.2305;
-const lng = 4.4265;
+const lat = 51.23017;
+const lng = 4.416005;
 
 const kaart = L.map('kaart').setView([lat, lng], 16);
 

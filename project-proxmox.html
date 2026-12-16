@@ -77,6 +77,9 @@
                     <div class="flex max-w-2xl flex-col gap-4 leading-relaxed">
                         <p>Proxmox VE is de host op mijn Intel NUC. Daarmee verdeel ik één kleine computer over meerdere gasten: virtuele machines en containers die elk hun eigen taak hebben.</p>
                         <p>Nu draaien er drie gasten: Nextcloud als NAS voor foto's, documenten en back-ups, Jellyfin als mediaserver en Tailscale voor toegang van buiten het thuisnetwerk. Een wachtwoordkluis met Bitwarden staat op de planning.</p>
+                        <p>Initieel wou ik enkel Nexcloud op een Debian runnen om als een pseudo NAS te dienen. Na de hardware upgrades echter realiseerde ik dat er veel meer mee kan gedaan worden.</p>
+                        <p>LXC-containers zijn lightweight versies van besturingsystemen, hebben niet veel performance nodig en zijn hierom ideaal als deze moeten gedraait worden op Proxmox</p>
+                        <p>Naast Nextcloud zet ik er ook Jellyfin wat een zelf gehoste variant is van Netflix. Deze is ook een LXC-container</p>
                     </div>
                     <div class="grid grid-cols-2 gap-4">
                         <img src="images/proxmox-structuur.webp" alt="Schema van Proxmox op de Intel NUC met de gasten Nextcloud, Jellyfin, Tailscale en het geplande Bitwarden, en de opslag op een NVMe-schijf met back-up naar een Toshiba-schijf" width="1600" height="900" loading="lazy" class="aspect-video w-full rounded-lg border border-gray-300 object-cover dark:border-gray-700">
