@@ -17,9 +17,9 @@ const mijnIcoon = L.icon({
 
 L.marker([lat, lng], {
   icon: mijnIcoon,
-  alt: 'Logo van Ayman Elomari op AP Hogeschool, campus Spoor Noord',
-  title: 'AP Hogeschool, campus Spoor Noord'
+  alt: 'Logo van Ayman Elomari op AP Hogeschool, campus Ellermanstraat',
+  title: 'AP Hogeschool, campus Ellermanstraat'
 })
   .addTo(kaart)
-  .bindPopup('AP Hogeschool, campus Spoor Noord')
+  .bindPopup('AP Hogeschool, campus Ellermanstraat')
   .openPopup();
